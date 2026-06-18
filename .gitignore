@@ -1,0 +1,17 @@
+.DS_Store
+
+# Maven / Java build output
+target/
+build/
+*.class
+*.war
+
+# IDE/runtime noise
+.metadata/
+.recommenders/
+Servers/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
